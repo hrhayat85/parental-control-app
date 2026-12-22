@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>যোগাযোগ — পরিবারবন্ধু (PoribarBondhu)</title>
+  <meta name="description" content="পরিবারবন্ধু (PoribarBondhu) টিমের সাথে যোগাযোগ করুন। যেকোনো প্রশ্ন, মতামত বা নতুন ফিচারের অনুরোধ সরাসরি আমাদের ইমেইলে পাঠান।">
+  <meta name="theme-color" content="#15803d">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="bn_BD">
+  <meta property="og:site_name" content="পরিবারবন্ধু (PoribarBondhu)">
+  <meta property="og:title" content="যোগাযোগ — পরিবারবন্ধু (PoribarBondhu)">
+  <meta property="og:description" content="প্রশ্ন, পরামর্শ বা নতুন ফিচারের অনুরোধ আমাদের লিখুন।">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315803d'/%3E%3Cpath d='M32 10l18 7v14c0 12.2-7.8 20.6-18 23-10.2-2.4-18-10.8-18-23V17l18-7z' fill='%23ffffff'/%3E%3Ccircle cx='32' cy='27' r='5.5' fill='%23f97316'/%3E%3Cpath d='M22 41c1.8-5.4 5.6-8 10-8s8.2 2.6 10 8' fill='none' stroke='%2315803d' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">মূল লেখায় যান</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="পরিবারবন্ধু হোম পেজ">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#15803d"/>
+          <path d="M32 11l17 6.5v13.2c0 11.4-7.2 19.3-17 21.8-9.8-2.5-17-10.4-17-21.8V17.5L32 11z" fill="#ffffff"/>
+          <circle cx="32" cy="27" r="5.5" fill="#f97316"/>
+          <path d="M22.5 40.5c1.7-5 5.3-7.5 9.5-7.5s7.8 2.5 9.5 7.5" fill="none" stroke="#15803d" stroke-width="4.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">পরিবারবন্ধু</span>
+          <span class="brand-sub">PoribarBondhu</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="প্রধান মেনু">
+        <a href="features.html" class="nav-link">ফিচার</a>
+        <a href="how-it-works.html" class="nav-link">কীভাবে কাজ করে</a>
+        <a href="tips.html" class="nav-link">টিপস</a>
+        <a href="about.html" class="nav-link">আমাদের সম্পর্কে</a>
+        <a href="faq.html" class="nav-link">প্রশ্নোত্তর</a>
+        <a href="contact.html" class="nav-link active" aria-current="page">যোগাযোগ</a>
+      </nav>
+
+      <a href="download.html" class="btn btn-primary btn-sm header-cta">ডাউনলোড করুন</a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="মোবাইল মেনু">
+    <div class="mobile-menu-links">
+      <a href="index.html" class="mobile-nav-link">হোম <span aria-hidden="true">›</span></a>
+      <a href="features.html" class="mobile-nav-link">ফিচার <span aria-hidden="true">›</span></a>
+      <a href="how-it-works.html" class="mobile-nav-link">কীভাবে কাজ করে <span aria-hidden="true">›</span></a>
+      <a href="tips.html" class="mobile-nav-link">টিপস <span aria-hidden="true">›</span></a>
+      <a href="about.html" class="mobile-nav-link">আমাদের সম্পর্কে <span aria-hidden="true">›</span></a>
+      <a href="faq.html" class="mobile-nav-link">প্রশ্নোত্তর <span aria-hidden="true">›</span></a>
+      <a href="contact.html" class="mobile-nav-link">যোগাযোগ <span aria-hidden="true">›</span></a>
+    </div>
+    <a href="download.html" class="btn btn-primary btn-block">Parent &amp; Kids App ডাউনলোড করুন</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">হোম</a>
+          <span aria-hidden="true">/</span>
+          <span>যোগাযোগ</span>
+        </div>
+        <h1>আমাদের সাথে যোগাযোগ করুন</h1>
+        <p>যেকোনো প্রশ্ন, মতামত বা নতুন ফিচারের অনুরোধ থাকলে নিচের ফর্মে লিখে পাঠান।</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info-list">
+            <div class="contact-info-card">
+              <div class="feature-icon icon-green" style="width:46px;height:46px;margin:0;flex-shrink:0;" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              </div>
+              <div>
+                <h3>ইমেইল ঠিকানা</h3>
+                <a href="mailto:support@poribarbondhu.com">support@poribarbondhu.com</a>
+                <p>যেকোনো সময় লিখে পাঠাতে পারেন।</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="feature-icon icon-orange" style="width:46px;height:46px;margin:0;flex-shrink:0;" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+              </div>
+              <div>
+                <h3>উত্তরের সময়</h3>
+                <p>সাধারণত ২৪–৪৮ ঘণ্টার মধ্যে আপনার ইমেইলে উত্তর দেওয়া হয়।</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="feature-icon icon-blue" style="width:46px;height:46px;margin:0;flex-shrink:0;" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3>তথ্যের নিরাপত্তা</h3>
+                <p>আপনার কোনো ব্যক্তিগত তথ্য আমরা অন্য কারো সাথে শেয়ার করি না। <a href="privacy.html">Privacy Policy</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="feedback-card" style="margin: 0;">
+            <form class="feedback-form" id="feedbackForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fbName">আপনার নাম <span class="form-optional">(ঐচ্ছিক)</span></label>
+                  <input type="text" id="fbName" class="form-control" placeholder="যেমন: মো. করিম" autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="fbEmail">আপনার ইমেইল <span class="form-optional">(ঐচ্ছিক)</span></label>
+                  <input type="email" id="fbEmail" class="form-control" placeholder="example@email.com" autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="fbTopic">কী বিষয়ে লিখতে চান?</label>
+                <select id="fbTopic" class="form-control">
+                  <option value="নতুন ফিচার চাই">নতুন ফিচার চাই</option>
+                  <option value="অ্যাপ সম্পর্কে প্রশ্ন">অ্যাপ সম্পর্কে প্রশ্ন</option>
+                  <option value="কোনো সমস্যা / পরামর্শ">কোনো সমস্যা / পরামর্শ</option>
+                  <option value="অন্যান্য মতামত">অন্যান্য মতামত</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fbMessage">আপনার বার্তা *</label>
+                <textarea id="fbMessage" class="form-control" placeholder="আপনার প্রশ্ন, মতামত বা পছন্দের ফিচারটি লিখুন..." required></textarea>
+              </div>
+
+              <div class="form-error" id="fbError" role="alert"></div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-block">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  বার্তা ইমেইলে পাঠান
+                </button>
+                <p class="form-hint">বার্তাটি ব্রাউজারে সংরক্ষিত হবে এবং আপনার ইমেইল অ্যাপ <strong>support@poribarbondhu.com</strong> ঠিকানাসহ খুলে যাবে।</p>
+              </div>
+            </form>
+
+            <div class="form-result" id="fbResult" role="status" aria-live="polite">
+              <strong>আপনার ইমেইল বার্তা প্রস্তুত!</strong>
+              <p>ইমেইল অ্যাপ খুলে গেলে শুধু Send বাটনে চাপ দিন। যদি স্বয়ংক্রিয়ভাবে না খোলে, নিচের বাটন ব্যবহার করুন:</p>
+              <div class="form-result-actions">
+                <a href="mailto:support@poribarbondhu.com" id="fbReopenMail" class="btn btn-green btn-sm">ইমেইল অ্যাপ আবার খুলুন</a>
+                <button type="button" id="fbCopyText" class="btn btn-secondary btn-sm">বার্তা কপি করুন</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="পরিবারবন্ধু">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#16a34a"/>
+              <path d="M32 11l17 6.5v13.2c0 11.4-7.2 19.3-17 21.8-9.8-2.5-17-10.4-17-21.8V17.5L32 11z" fill="#ffffff"/>
+              <circle cx="32" cy="27" r="5.5" fill="#f97316"/>
+              <path d="M22.5 40.5c1.7-5 5.3-7.5 9.5-7.5s7.8 2.5 9.5 7.5" fill="none" stroke="#15803d" stroke-width="4.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">পরিবারবন্ধু</span>
+              <span class="brand-sub">PoribarBondhu</span>
+            </span>
+          </a>
+          <p>বাংলাদেশের প্রতিটি পরিবারে নিরাপদ ও সুস্থ মোবাইল ব্যবহারের অভ্যাস গড়ে তুলতে একটি সহজ, স্বচ্ছ ও বিশ্বস্ত parental control app।</p>
+          <div class="bd-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#006a4e"/><circle cx="11" cy="12" r="5" fill="#f42a41"/></svg>
+            বাংলাদেশের পরিবারের জন্য তৈরি
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>পেজসমূহ</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">হোম</a></li>
+            <li><a href="features.html">ফিচার</a></li>
+            <li><a href="how-it-works.html">কীভাবে কাজ করে</a></li>
+            <li><a href="tips.html">বাবা-মায়ের টিপস</a></li>
+            <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+            <li><a href="faq.html">প্রশ্নোত্তর</a></li>
+            <li><a href="download.html">ডাউনলোড</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>যোগাযোগ ও নীতিমালা</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="mailto:support@poribarbondhu.com">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                support@poribarbondhu.com
+              </a>
+            </li>
+            <li><a href="contact.html">যোগাযোগ ফর্ম</a></li>
+            <li><a href="privacy.html">Privacy Policy (গোপনীয়তা নীতি)</a></li>
+            <li><a href="terms.html">Terms (ব্যবহারের শর্তাবলী)</a></li>
+            <li><a href="admin.html">Admin Panel (ডেমো)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© ২০২৬ পরিবারবন্ধু (PoribarBondhu)। সর্বস্বত্ব সংরক্ষিত।</p>
+        <p class="footer-trust-note">সম্পূর্ণ স্বচ্ছ • কোনো মেসেজ বা কল পড়া হয় না</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="উপরে ফিরে যান">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <div class="toast" id="appToast" role="status" aria-live="polite">
+    <div class="toast-icon" aria-hidden="true">✓</div>
+    <div class="toast-body">
+      <strong id="toastTitle">তথ্য</strong>
+      <span id="toastMessage"></span>
+    </div>
+    <button type="button" class="toast-close" id="toastClose" aria-label="বার্তা বন্ধ করুন">&times;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

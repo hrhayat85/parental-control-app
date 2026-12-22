@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>সব ফিচার — পরিবারবন্ধু (PoribarBondhu)</title>
+  <meta name="description" content="পরিবারবন্ধু (PoribarBondhu) অ্যাপের ৮টি সহজ ও কার্যকর ফিচার এক নজরে দেখুন — স্ক্রিন টাইম, অ্যাপ ব্লক, ঘুম ও পড়ার মোড, নতুন অ্যাপ সতর্কবার্তা ও সম্পূর্ণ স্বচ্ছতা।">
+  <meta name="keywords" content="পরিবারবন্ধু ফিচার, PoribarBondhu features, screen time report Bangla, app blocker Bangladesh">
+  <meta name="theme-color" content="#15803d">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="bn_BD">
+  <meta property="og:site_name" content="পরিবারবন্ধু (PoribarBondhu)">
+  <meta property="og:title" content="সব ফিচার — পরিবারবন্ধু (PoribarBondhu)">
+  <meta property="og:description" content="বাবা-মায়ের দুশ্চিন্তা কমাতে ৮টি সহজ ফিচার — মেসেজ বা কল পড়া ছাড়াই সম্পূর্ণ নিরাপদ।">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315803d'/%3E%3Cpath d='M32 10l18 7v14c0 12.2-7.8 20.6-18 23-10.2-2.4-18-10.8-18-23V17l18-7z' fill='%23ffffff'/%3E%3Ccircle cx='32' cy='27' r='5.5' fill='%23f97316'/%3E%3Cpath d='M22 41c1.8-5.4 5.6-8 10-8s8.2 2.6 10 8' fill='none' stroke='%2315803d' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">মূল লেখায় যান</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="পরিবারবন্ধু হোম পেজ">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#15803d"/>
+          <path d="M32 11l17 6.5v13.2c0 11.4-7.2 19.3-17 21.8-9.8-2.5-17-10.4-17-21.8V17.5L32 11z" fill="#ffffff"/>
+          <circle cx="32" cy="27" r="5.5" fill="#f97316"/>
+          <path d="M22.5 40.5c1.7-5 5.3-7.5 9.5-7.5s7.8 2.5 9.5 7.5" fill="none" stroke="#15803d" stroke-width="4.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">পরিবারবন্ধু</span>
+          <span class="brand-sub">PoribarBondhu</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="প্রধান মেনু">
+        <a href="features.html" class="nav-link active" aria-current="page">ফিচার</a>
+        <a href="how-it-works.html" class="nav-link">কীভাবে কাজ করে</a>
+        <a href="tips.html" class="nav-link">টিপস</a>
+        <a href="about.html" class="nav-link">আমাদের সম্পর্কে</a>
+        <a href="faq.html" class="nav-link">প্রশ্নোত্তর</a>
+        <a href="contact.html" class="nav-link">যোগাযোগ</a>
+      </nav>
+
+      <a href="download.html" class="btn btn-primary btn-sm header-cta">ডাউনলোড করুন</a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="মোবাইল মেনু">
+    <div class="mobile-menu-links">
+      <a href="index.html" class="mobile-nav-link">হোম <span aria-hidden="true">›</span></a>
+      <a href="features.html" class="mobile-nav-link">ফিচার <span aria-hidden="true">›</span></a>
+      <a href="how-it-works.html" class="mobile-nav-link">কীভাবে কাজ করে <span aria-hidden="true">›</span></a>
+      <a href="tips.html" class="mobile-nav-link">টিপস <span aria-hidden="true">›</span></a>
+      <a href="about.html" class="mobile-nav-link">আমাদের সম্পর্কে <span aria-hidden="true">›</span></a>
+      <a href="faq.html" class="mobile-nav-link">প্রশ্নোত্তর <span aria-hidden="true">›</span></a>
+      <a href="contact.html" class="mobile-nav-link">যোগাযোগ <span aria-hidden="true">›</span></a>
+    </div>
+    <a href="download.html" class="btn btn-primary btn-block">Parent &amp; Kids App ডাউনলোড করুন</a>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">হোম</a>
+          <span aria-hidden="true">/</span>
+          <span>ফিচার</span>
+        </div>
+        <h1>সব ফিচার এক নজরে</h1>
+        <p>
+          গ্রামের কিংবা শহরের যেকোনো অভিভাবকের জন্য সহজ, স্পষ্ট ও সম্পূর্ণ স্বচ্ছ ৮টি দরকারি ফিচার — কোনো গোপন নজরদারি ছাড়াই।
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="features-grid-4">
+          <article class="feature-card">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+            </div>
+            <h3>১. আজকের স্ক্রিন টাইম রিপোর্ট</h3>
+            <p>সারা দিনে সন্তান মোট কত ঘণ্টা ও কত মিনিট মোবাইল ব্যবহার করেছে, সহজ বাংলায় এক নজরে দেখুন।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-blue" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <h3>২. কোন অ্যাপ কতক্ষণ ব্যবহার</h3>
+            <p>YouTube, গেম বা সোশ্যাল মিডিয়া — প্রতিটি অ্যাপের আলাদা সময় ও পরিষ্কার বার-চার্ট দেখুন।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-orange" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <h3>৩. নতুন অ্যাপ সতর্কবার্তা</h3>
+            <p>সন্তানের ফোনে নতুন কোনো অ্যাপ বা গেম ইনস্টল হলেই সাথে সাথে আপনার ফোনে নোটিফিকেশন পাবেন।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-purple" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="20" x2="6" y2="14"/><line x1="12" y1="20" x2="12" y2="8"/><line x1="18" y1="20" x2="18" y2="4"/></svg>
+            </div>
+            <h3>৪. দৈনিক ও সাপ্তাহিক রিপোর্ট</h3>
+            <p>গত ৭ দিনের তুলনামূলক রিপোর্ট দেখে সহজে বুঝুন ফোনের ব্যবহার কমছে নাকি বাড়ছে।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-rose" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/></svg>
+            </div>
+            <h3>৫. অ্যাপ ব্লক ও সময়ের সীমা</h3>
+            <p>বেশি ব্যবহৃত গেম বা বিনোদন অ্যাপে দৈনিক সময়সীমা ঠিক করুন এবং সময় শেষ হলে ব্লক করে দিন।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-amber" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </div>
+            <h3>৬. ঘুম ও পড়ার মোড</h3>
+            <p>সন্ধ্যায় পড়ার সময় ও রাতে ঘুমের সময় স্বয়ংক্রিয়ভাবে অপ্রয়োজনীয় অ্যাপ বিরতি রাখুন।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-green" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>৭. একাধিক সন্তানের ফোন</h3>
+            <p>একই Parent App থেকে সর্বোচ্চ ৩টি সন্তানের ফোনের আলাদা আলাদা রিপোর্ট সহজেই দেখুন (প্রিমিয়াম)।</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-blue" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>৮. ১০০% স্বচ্ছ ও নিরাপদ সংযোগ</h3>
+            <p>কোনো লুকানো আইকন নেই, SMS বা কল পড়ে না এবং কম ইন্টারনেট ও কম ব্যাটারি খরচ করে।</p>
+          </article>
+        </div>
+
+        <div class="transparency-banner">
+          <div class="transparency-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div class="transparency-body">
+            <h3>আমরা সন্তানের গোপনীয়তাকে সম্মান করি</h3>
+            <p>পরিবারবন্ধু কখনোই SMS, WhatsApp মেসেজ, কল লগ, কল রেকর্ডিং কিংবা ছবি-ভিডিও সংগ্রহ করে না। এটি বিশ্বাসের ভিত্তিতে তৈরি একটি সুস্থ পারিবারিক সহায়ক অ্যাপ।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="cta-strip">
+          <h2>আজই পরিবারবন্ধু শুরু করুন</h2>
+          <p>মাত্র ৪টি সহজ ধাপে বাবা-মায়ের সাথে সন্তানের ফোন যুক্ত করে রিপোর্ট দেখুন।</p>
+          <div class="cta-strip-actions">
+            <a href="download.html" class="btn btn-primary">ডাউনলোড পেজে যান</a>
+            <a href="how-it-works.html" class="btn btn-secondary">কীভাবে কাজ করে দেখুন</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="পরিবারবন্ধু">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#16a34a"/>
+              <path d="M32 11l17 6.5v13.2c0 11.4-7.2 19.3-17 21.8-9.8-2.5-17-10.4-17-21.8V17.5L32 11z" fill="#ffffff"/>
+              <circle cx="32" cy="27" r="5.5" fill="#f97316"/>
+              <path d="M22.5 40.5c1.7-5 5.3-7.5 9.5-7.5s7.8 2.5 9.5 7.5" fill="none" stroke="#15803d" stroke-width="4.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">পরিবারবন্ধু</span>
+              <span class="brand-sub">PoribarBondhu</span>
+            </span>
+          </a>
+          <p>বাংলাদেশের প্রতিটি পরিবারে নিরাপদ ও সুস্থ মোবাইল ব্যবহারের অভ্যাস গড়ে তুলতে একটি সহজ, স্বচ্ছ ও বিশ্বস্ত parental control app।</p>
+          <div class="bd-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#006a4e"/><circle cx="11" cy="12" r="5" fill="#f42a41"/></svg>
+            বাংলাদেশের পরিবারের জন্য তৈরি
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>পেজসমূহ</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">হোম</a></li>
+            <li><a href="features.html">ফিচার</a></li>
+            <li><a href="how-it-works.html">কীভাবে কাজ করে</a></li>
+            <li><a href="tips.html">বাবা-মায়ের টিপস</a></li>
+            <li><a href="about.html">আমাদের সম্পর্কে</a></li>
+            <li><a href="faq.html">প্রশ্নোত্তর</a></li>
+            <li><a href="download.html">ডাউনলোড</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>যোগাযোগ ও নীতিমালা</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="mailto:support@poribarbondhu.com">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                support@poribarbondhu.com
+              </a>
+            </li>
+            <li><a href="contact.html">যোগাযোগ ফর্ম</a></li>
+            <li><a href="privacy.html">Privacy Policy (গোপনীয়তা নীতি)</a></li>
+            <li><a href="terms.html">Terms (ব্যবহারের শর্তাবলী)</a></li>
+            <li><a href="admin.html">Admin Panel (ডেমো)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© ২০২৬ পরিবারবন্ধু (PoribarBondhu)। সর্বস্বত্ব সংরক্ষিত।</p>
+        <p class="footer-trust-note">সম্পূর্ণ স্বচ্ছ • কোনো মেসেজ বা কল পড়া হয় না</p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="উপরে ফিরে যান">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
